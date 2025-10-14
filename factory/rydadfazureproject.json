@@ -1,0 +1,9 @@
+{
+	"name": "rydadfazureproject",
+	"location": "polandcentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4c2f3199-8792-4eb2-bfe6-e89486e216d4",
+		"tenantId": "68e3426c-935e-4da4-bd90-d6777ca6cd23"
+	}
+}
